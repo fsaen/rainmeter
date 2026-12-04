@@ -1,11 +1,8 @@
 # RAINMETER 
 
-\<div align="center">
-
-\<img src="assets/banner.png" width="100%" alt="Rainmeter Skins Banner">
-
-\</div>
-
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="Rainmeter Skins Banner">
+</div>
 
 
 
