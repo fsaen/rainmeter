@@ -14,7 +14,7 @@ Place fsaen.ini inside the folder.
 
 Open Documents\Rainmeter\Skins.
 
-Paste the Fsaen folder into the Skins directory.
+Paste the fsaen folder into the Skins directory.
 
 Open Rainmeter and click Refresh all.
 
