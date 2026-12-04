@@ -7,6 +7,7 @@
 WARNING: MAKE SURE YOU HAVE THE Anurati FONT INSTALLED ON YOUR DEVICE
 
 <> installation
+
 Create a folder named fsaen.
 
 Place fsaen.ini inside the folder.
