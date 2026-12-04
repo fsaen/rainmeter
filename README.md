@@ -1,2 +1,11 @@
-# rainmeter
-some skins i made for rainmeter
+# RAINMETER 
+
+\<div align="center">
+
+\<img src="assets/banner.png" width="100%" alt="Rainmeter Skins Banner">
+
+
+
+
+
+
